@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101b3d, #273d75);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #ffffff;
+}
+
+main {
+    width: 100%;
+    max-width: 650px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    background: #ffffff;
+    color: #222222;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+    color: #182c61;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.logo {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.description {
+    margin-bottom: 25px;
+    color: #666666;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #dddddd;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button,
+.bouton {
+    border: none;
+    background: #2949a1;
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+button:hover,
+.bouton:hover {
+    background: #172e70;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.lien {
+    display: block;
+    margin-top: 25px;
+    color: #2949a1;
+    text-decoration: none;
+}
+
+.lien:hover {
+    text-decoration: underline;
+}
+
+.erreur {
+    color: #d62828;
+    margin: 0 auto 10px;
+    text-align: center;
+}
+
+.niveaux {
+    margin-top: 25px;
+}
+
+.niveau {
+    min-height: 85px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.niveau small {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.facile {
+    background: #198754;
+}
+
+.moyen {
+    background: #ed9b16;
+}
+
+.difficile {
+    background: #d62828;
+}
+
+.informations {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+    color: #555555;
+}
+
+.progression {
+    background: #e8edfa;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: #182c61;
+    font-weight: bold;
+}
+
+.score-live {
+    color: #198754;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.timer {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #d62828;
+}
+
+.question-box {
+    background: #f5f7fc;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.theme {
+    color: #2949a1;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.question-box h2 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.reponse {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: left;
+    background: #ffffff;
+}
+
+.reponse:hover {
+    background: #e8edfa;
+}
+
+.reponse input {
+    cursor: pointer;
+}
+
+#answerList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#btnSuivant {
+    margin-top: 15px;
+}
+
+.score {
+    font-size: 50px;
+    font-weight: bold;
+    color: #198754;
+    margin: 25px 0;
+}
+
+.resultat h3 {
+    margin: 20px 0;
+    font-size: 17px;
+}
+
+.resultat .bouton {
+    display: block;
+    margin-top: 15px;
+}
+
+.secondaire {
+    background: #198754;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+th,
+td {
+    padding: 13px 8px;
+    border-bottom: 1px solid #dddddd;
+}
+
+th {
+    background: #2949a1;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f0f3fa;
+}
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .question-box {
+        padding: 15px;
+    }
+
+    .question-box h2 {
+        font-size: 17px;
+    }
+
+    .informations {
+        flex-direction: column;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 9px 4px;
+    }
+
+}
